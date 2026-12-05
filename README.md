@@ -13,9 +13,9 @@
 
 <br/>
 
-## hey, you found me.
+## hey, you found me..😅
 
-i'm **chiradeep**, doing some *curious things* and experimenting with a bunch of stuff.<br/>
+i'm **Chiradeep**, doing some *curious things* and experimenting with a bunch of stuff.<br/>
 come look around.
 
 <br/>
