@@ -15,16 +15,38 @@
 
 hey, you found me. i'm chiradeep, doing some curious things and experimenting with a bunch of stuff. come look around.
 
-<br/>
+### stack
 
-<img src="stack-software_engineering.png" alt="Terminal window listing software engineering tools: Next.js, React, TypeScript, Tailwind CSS, HTML, CSS, JavaScript" width="100%"/>
+*tools i use or have explored. not every project uses every one.*
 
-<img src="stack-ai_and_data.png" alt="Terminal window listing AI and data tools: Python, PyTorch, TensorFlow, scikit-learn, Anaconda" width="100%"/>
+**Software engineering**<br/>
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img alt="React" src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=white"/>
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white"/>
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=white"/>
+<img alt="HTML" src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white"/>
+<img alt="CSS" src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white"/>
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-b59b00?style=flat-square&logo=javascript&logoColor=white"/>
 
-<img src="stack-development_environment.png" alt="Terminal window listing development tools: Git, GitHub, VS Code, Linux, Vercel, Supabase" width="100%"/>
+**AI and data**<br/>
+<img alt="Python" src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white"/>
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-ee4c2c?style=flat-square&logo=pytorch&logoColor=white"/>
+<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-ff6f00?style=flat-square&logo=tensorflow&logoColor=white"/>
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-f7931e?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img alt="Anaconda" src="https://img.shields.io/badge/Anaconda-44a833?style=flat-square&logo=anaconda&logoColor=white"/>
 
-<img src="stack-creative_environment.png" alt="Terminal window listing creative tools: BandLab, Photography, Creative Writing" width="100%"/>
+**Dev environment**<br/>
+<img alt="Git" src="https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white"/>
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white"/>
+<img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007acc?style=flat-square"/>
+<img alt="Linux" src="https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white"/>
+<img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
+<img alt="Supabase" src="https://img.shields.io/badge/Supabase-1f8f63?style=flat-square&logo=supabase&logoColor=white"/>
 
-<br/>
+**Creative**<br/>
+<img alt="BandLab" src="https://img.shields.io/badge/BandLab-f12c18?style=flat-square&logo=bandlab&logoColor=white"/>
+<img alt="Photography" src="https://img.shields.io/badge/Photography-444444?style=flat-square"/>
+<img alt="Creative writing" src="https://img.shields.io/badge/Creative%20writing-444444?style=flat-square"/>
 
-<div align="center"><img src="quote.png" alt="Dialog box: make mistakes, learn quietly, and live unapologetically." width="70%"/></div>
+
+> make mistakes, learn quietly, and live unapologetically.
