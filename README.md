@@ -13,16 +13,12 @@
 
 <br/>
 
-<div align="center">
+## hey, you found me..😅
 
-## hey, you found me.
-
-i'm **chiradeep**, doing some *curious things* and experimenting with a bunch of stuff.<br/>
+i'm **Chiradeep**, doing some *curious things* and experimenting with a bunch of stuff.<br/>
 come look around.
 
 <br/>
-
-</div>
 
 ### stack
 
@@ -64,7 +60,20 @@ come look around.
 
 <div align="center">
 
-<img alt="GitHub stats" width="49%" src="https://github-readme-stats-beige-psi-74.vercel.app/api?username=ChiradeepFinn&show_icons=true&hide_border=true&bg_color=050805&title_color=60ff96&icon_color=60ff96&text_color=c8f5d4&ring_color=60ff96&border_radius=4"/>
-<img alt="Top languages" width="49%" src="https://github-readme-stats-beige-psi-74.vercel.app/api/top-langs/?username=ChiradeepFinn&layout=compact&hide_border=true&bg_color=050805&title_color=60ff96&text_color=c8f5d4&border_radius=4"/>
+### find me
+
+<a href="https://instagram.com/bychiradeep"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-e4405f?style=flat-square&logo=instagram&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/chiradeep-s-3b8b913ba/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.youtube.com/@bychiradeep"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-e62117?style=flat-square&logo=youtube&logoColor=white"/></a>
+<a href="https://discord.com/users/1224950290084794395"><img alt="Discord" src="https://img.shields.io/badge/Discord-5865f2?style=flat-square&logo=discord&logoColor=white"/></a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img alt="GitHub stats" width="49%" src="https://github-readme-stats-beige-psi-74.vercel.app/api?username=ChiradeepFinn&show_icons=true&hide_border=true&bg_color=050805&title_color=60ff96&icon_color=60ff96&text_color=c8f5d4&ring_color=60ff96&border_radius=4&card_width=467"/>
+<img alt="Top languages" width="49%" src="https://github-readme-stats-beige-psi-74.vercel.app/api/top-langs/?username=ChiradeepFinn&layout=compact&hide_border=true&bg_color=050805&title_color=60ff96&text_color=c8f5d4&border_radius=4&card_width=467&langs_count=6"/>
 
 </div>
